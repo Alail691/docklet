@@ -1,0 +1,6 @@
+# 装了 mold 之后取消下面注释，链接速度提升明显：
+#   sudo apt install -y mold clang
+#
+# [target.x86_64-unknown-linux-gnu]
+# linker = "clang"
+# rustflags = ["-C", "link-arg=-fuse-ld=mold"]

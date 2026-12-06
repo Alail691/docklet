@@ -1,0 +1,52 @@
+# Rust 编译产物
+/target/
+**/*.rs.bk
+*.pdb
+
+# 运行时数据
+/var/
+/data/
+/tmp/
+/snapshots/
+/rootfs/
+/testdata/rootfs/
+
+# 生成的镜像与层
+*.tar
+*.tar.gz
+*.tar.zst
+!tests/fixtures/*.tar
+
+# 日志与性能产物
+*.log
+logs/
+perf.data*
+flamegraph.svg
+
+# 敏感信息
+.env
+*.env
+!*.env.example
+*.pem
+*.key
+*.crt
+secrets/
+
+# 编辑器
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 杂项
+*.pid
+*.sock
+core
+core.*

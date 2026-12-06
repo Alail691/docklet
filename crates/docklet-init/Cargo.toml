@@ -1,0 +1,17 @@
+[package]
+name = "docklet-init"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "docklet-init"
+path = "src/main.rs"
+
+[dependencies]
+docklet-common = { workspace = true }
+
+nix        = { workspace = true }
+libc       = { workspace = true }
+anyhow     = { workspace = true }
+serde_json = { workspace = true }

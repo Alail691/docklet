@@ -1,0 +1,12 @@
+[package]
+name = "docklet-registry"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "docklet-registry"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = { workspace = true }
